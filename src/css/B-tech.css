@@ -234,7 +234,7 @@ section#tec-sus{
 
 footer{
     background: linear-gradient(to left,#CF6123, #9b3c1b );
-    margin-top: 4vw;
+  
     padding: 25px 8vw 0px;
 
     position: relative;
@@ -477,17 +477,73 @@ footer{
         padding-bottom: 10px;
         text-align: center;
     }
+    section#tecAlimento{
+        text-align: center;
+        h2{
+            padding: 2vw 0 ;
+            font-size: 1.7rem;
+        }
+        p{
+            padding: 0px 0 20px 0;
+            font-size: 1rem;
+        }
+    }
 
-    #automacao {
-        flex-direction: column;
-        align-items: center;
-        gap: 24px;
-        padding: 32px 20px;
+    section#tecnologias{
+        ul{
+            display: block;
+            text-align: center;
+
+            li{
+                width: auto;
+                padding: 1.5rem;
+                margin-top:20px;
+            }
+        }
+    }
+
+    section#bio{
+        h2{
+            font-size: 2rem;
+        }
+        p{
+            font-size: 1rem;
+        }
+    }
+
+    section#automacao{
+            
+            display: block;
+            text-align: center;
+            h2{
+                font-size: 2rem;
+                padding: 2vw 0;
+            }
+            p{
+                font-size: 1rem;
+                padding-bottom: 2vw;
+            }
+    }
+    
+    section#tec-sus{
+        h2{
+            font-size: 2rem;
+        }
+        p{
+            font-size: 1.1rem;
+        }
+        ul{
+            display: block;
+
+            li{
+                margin: 2vw 0;
+            }
+        }
     }
 
         footer {
         padding: 30px 7vw 0;
-        margin-top: 30px;
+
         background: linear-gradient(to left,#CF6123, #9b3c1b );
     }
 
