@@ -308,6 +308,7 @@ section#produtos h2 span {
 /* === Dados === */
 
 section#dados{
+
     background-color: #CF6123;
 
     box-shadow: 5px 5px 15px 15px rgba(0, 0, 0, 0.18);
@@ -325,7 +326,7 @@ section#dados{
         display: flex;
         justify-content: space-between;
         align-items: flex-start;
-        gap: 30px;
+        gap: 100px;
         padding: 6vw;
         justify-content: space-around;
         
@@ -333,8 +334,8 @@ section#dados{
 
         li{
             background-color: #fff;
-            width: 311px;
-            height: 450px;
+            width: 320px;
+            height: 470px;
 
             padding: 2vw 2vw 3.5vw 2vw;
             border-radius: 2vw;
@@ -352,7 +353,7 @@ section#dados{
 
             p{
                 color: #CF6123;
-                font-size: 1.15rem;
+                font-size: 1.1rem;
                 padding: 10px 0 2px 2px;
             }
         }
@@ -364,7 +365,7 @@ section#dados{
 
 footer{
     background: linear-gradient(to left,#CF6123, #9b3c1b );
-    margin-top: 4vw;
+
     padding: 25px 8vw 0px;
 
     position: relative;
@@ -584,7 +585,7 @@ footer{
 
 
     header {
-        height: 680px;
+        height: 480px;
         background-position: center;
     }
 
@@ -846,16 +847,7 @@ footer{
     }
 
     
-    header .banner{
-        height:500px ;
-        h1{
-            font-size: 6rem;
-        }
 
-        h2{
-            font-size: 3.5rem;
-        }
-    }
 
 
     footer{
