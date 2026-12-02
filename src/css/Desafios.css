@@ -79,7 +79,7 @@ main {
 /* === crescimento == */
 
 #crescimento{
-    padding: 57px 60px;
+    padding: 3.5vw 6vw;
     display: flex;
     justify-content: space-between;
     gap: 60px;
@@ -143,7 +143,7 @@ main {
 /* === clima == */
 
 #clima{
-    padding: 57px 60px;
+    padding: 3.5vw 6vw;
 
     h3{
         font-size: 44px;
@@ -221,9 +221,9 @@ main {
 /* === oq fazer == */
 
 #oq-fazer{
-    padding: 57px 80px;
+    padding: 3.5vw 6vw;
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
     gap: 40px;
 
     h3{
@@ -241,7 +241,7 @@ main {
     }
 
     img{
-        width: 640px;
+        width: 700px;
     }
 
     ul{
@@ -267,7 +267,7 @@ main {
 
 footer{
     background: linear-gradient(to left,#CF6123, #9b3c1b );
-    margin-top: 4vw;
+
     padding: 25px 8vw 0px;
 
     position: relative;
@@ -569,6 +569,9 @@ footer{
     section#clima{
         display: block;
         text-align: center;
+        h3{
+            font-size: 2.2rem;
+        }
 
         ul{
             display: block;
@@ -587,7 +590,12 @@ footer{
     section#oq-fazer{
         display: block;
         
-
+        h2{
+            padding: 2vw 0 0 0  ;
+        }
+        h3{
+            font-size: 2rem;
+        }
         li{
             width: 100%;
             text-align: left;
