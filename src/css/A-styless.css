@@ -206,8 +206,7 @@ footer{
 
             background: #F7F1E8;
 
-            /*width: 120px;
-            height: 80px;*/
+            
             padding: 5px 10px;
             gap: 5px;
             border-radius: 6px;
@@ -238,6 +237,7 @@ footer{
 
         .social-icons a img{
             padding: 2.5vw 10px 0;
+            
             
         }
     
