@@ -162,20 +162,21 @@ footer{
         padding: 12px 0px 0 8px;
     }
 
-    #desenvolvedores {
+    .desenvolvedores {
         padding: 40px 0 10px 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
         p {
-            text-align: center;
             padding: 0;
             margin: 0 0 8px;
         }
 
         h4{
-            text-align: center;
             color: #fff;
             font-weight: bold;
             font-size: 1.5rem;
-            padding: 0;
+            padding: 20px;
             margin: 0 0 8px;
         }
     }
@@ -183,7 +184,7 @@ footer{
     .mapa{
         width: 30%;
         padding-left: 4vw;
-        h4{
+        h3{
             color: #fff;
             font-weight: bold;
             font-size: 1.5rem;
@@ -272,19 +273,6 @@ footer{
 
         position: relative;
         z-index: 1;
-    }
-
-    .triangulos-footer{
-        position: absolute;
-
-        width: 400px;
-        height: auto;
-        right: 4%;
-        top: -5px;
-
-        z-index: 1;
-
-        pointer-events: none;
     }
 
 }
@@ -490,9 +478,7 @@ footer{
     }
 }
 
-/* =================================
-   MODO ESCURO
-================================= */
+/* MODO ESCURO */
 
 /* Variáveis do modo claro */
 :root {
@@ -619,11 +605,6 @@ body.dark-mode footer .button-footer div {
 
 body.dark-mode footer .button-footer div p {
     color: #f7f1e8;
-}
-
-/* Triângulos do rodapé */
-body.dark-mode footer .triangulos-footer {
-    opacity: 0.35;
 }
 
 /* Imagens do conteúdo */
