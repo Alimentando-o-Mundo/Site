@@ -288,6 +288,7 @@ footer{
         p {
             padding: 0;
             margin: 0 0 8px;
+            max-width: none;
         }
 
         h4{
@@ -573,6 +574,11 @@ footer{
         align-items: center;
         gap: 35px;
         text-align: center;
+    }
+    footer div.desenvolvedores{
+        display: block;
+        text-align: center;
+        padding: 20px;
     }
 
     footer .geral,
